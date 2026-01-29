@@ -1,0 +1,64 @@
+{
+  "_info": "Maker Radio Artist Database",
+  "artists": {
+    "erin banwell": {
+      "name": "Erin Banwell",
+      "local": true,
+      "city": "Chico, CA",
+      "genre": "Singer-Songwriter",
+      "bio": "",
+      "links": {
+        "youtube": "https://www.youtube.com/@MakerRadio"
+      }
+    },
+    "jazzy dee": {
+      "name": "Jazzy Dee",
+      "local": true,
+      "city": "Chico, CA",
+      "genre": "Funk / Soul",
+      "bio": "",
+      "links": {}
+    },
+    "second hand smoke": {
+      "name": "Second Hand Smoke",
+      "local": true,
+      "city": "Chico, CA",
+      "genre": "",
+      "bio": "",
+      "links": {}
+    },
+    "what is art": {
+      "name": "What Is Art",
+      "local": true,
+      "city": "Chico, CA",
+      "genre": "Local Recordings",
+      "bio": "Local Chico recordings",
+      "links": {}
+    },
+    "yoseb": {
+      "name": "Yoseb",
+      "local": true,
+      "city": "Chico, CA",
+      "genre": "Hip-Hop / Rap",
+      "bio": "Chico rapper who hosts Chico Wave and Hot Hits on Maker Radio.",
+      "links": {
+        "soundcloud": "https://soundcloud.com/yoseb",
+        "instagram": "https://www.instagram.com/yosebtv/"
+      }
+    },
+    "debajito": {
+      "name": "Debajito",
+      "local": true,
+      "city": "Chico, CA",
+      "genre": "Latin / World / Cumbia",
+      "bio": "Debajito is a seven-member Chico band formed in 2021 that creates borderless, multilingual music fusing cumbia, reggae, ska, hip-hop, and Andean sounds. With members from Chile, Mexico, Peru, and the US, they perform in Spanish, English, and Portuguese. Frontman Pablo Kee teaches environmental engineering at Chico State. Their 2025 debut album Entremundos explores migration, identity, and resistance through high-energy dance music rooted in social justice.",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b0/f1/e4/b0f1e4b0-5c4b-179a-1b88-d3f3171bba76/199800139277.jpg/600x600bb.jpg",
+      "links": {
+        "bandcamp": "https://debajitomusic.bandcamp.com",
+        "itunes": "https://music.apple.com/search?term=debajito",
+        "instagram": "https://www.instagram.com/debajitomusic/",
+        "website": "https://www.debajitomusic.com/"
+      }
+    }
+  }
+}

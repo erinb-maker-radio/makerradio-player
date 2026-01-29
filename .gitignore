@@ -1,0 +1,13 @@
+node_modules/
+artwork/
+artwork-backup*/
+*.log
+agent-state.json
+artwork-cache.json
+artwork-meta.json
+artwork-meta-backup*.json
+feedback.json
+branding-video.mp4
+logo.jpg
+logo.webp
+public/

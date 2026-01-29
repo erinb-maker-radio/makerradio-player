@@ -1,0 +1,15 @@
+{
+  "name": "makerradio-ws",
+  "version": "1.0.0",
+  "description": "Maker Radio WebSocket Server for real-time now playing updates",
+  "main": "websocket-server.js",
+  "scripts": {
+    "start": "node websocket-server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "geoip-lite": "^1.4.10",
+    "ws": "^8.18.0",
+    "youtube-search-api": "^2.0.1"
+  }
+}
